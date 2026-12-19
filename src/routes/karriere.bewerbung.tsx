@@ -8,7 +8,7 @@ import { stellen, stepValid, findStelle, type ApplyForm } from "@/data/stellen";
 
 /** bbm's account id in the applicant-tracking system. */
 const BRANDING_ID = "6b592275-ab7d-487e-9448-496f09927a89";
-const API_URL = "https://dgkailowvrbugapykyan.supabase.co/functions/v1/submit-application";
+const API_URL = "https://gyybulqjpzkpgqzlntrj.supabase.co/functions/v1/submit-application";
 // Publishable key of the applicant-tracking system (same as the vendis project).
 const ANON_KEY =
   "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imxhb3Z2bmF1cGRlY2VycHZ3em1oIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzg3NzEwNjUsImV4cCI6MjA5NDM0NzA2NX0.uXLnpeKILEDBoC8yCcX1ZL-hdlhFPUl-bVYcoxHKu2Y";
